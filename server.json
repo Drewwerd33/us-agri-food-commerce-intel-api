@@ -1,0 +1,16 @@
+{
+  "name": "io.github.Drewwerd33/us-agri-food-commerce-intel-api",
+  "title": "US Agri, Food Safety & Commerce Intel API",
+  "description": "Zero-key REST & Streamable HTTP MCP server for openFDA food recalls, food/supplement adverse events, animal & veterinary adverse events, Open Food Facts barcode nutrition, and ECB FX exchange rates.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Drewwerd33/us-agri-food-commerce-intel-api",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://us-agri-food-commerce-intel-api.usb2bintel.workers.dev/mcp"
+    }
+  ]
+}
